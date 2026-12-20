@@ -3,7 +3,7 @@
  *
  * Simulador de un sistema de ficheros tipo ext muy simplificado.
  * Asignatura: Sistemas Operativos 2026-2027
- * Alumnos: [NOMBRE ALUMNO 1] y [NOMBRE ALUMNO 2]
+ * Alumno: Kevin Vladimir Estrada Ocampo
  *
  * La "particion" es el fichero binario particion.bin (100 bloques de 512 bytes):
  *   bloque 0      -> superbloque

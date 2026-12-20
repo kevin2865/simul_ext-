@@ -1,8 +1,7 @@
 Proyecto Sistemas Operativos 2026-2027 - Simulador de sistema de ficheros ext
 
-Alumnos:
-  - [NOMBRE Y APELLIDOS ALUMNO 1]
-  - [NOMBRE Y APELLIDOS ALUMNO 2]
+Alumno:
+  - Kevin Vladimir Estrada Ocampo
 
 Ficheros:
   simul_ext.c   - código fuente del simulador
