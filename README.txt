@@ -1,7 +1,7 @@
 Proyecto de Sistemas Operativos 2026-2027 - simul_ext
 
 Alumno:
-  - Kevin Vladimir Estrada Ocampo
+  - Kevin Vladimir Estrada Ocampo (INSO2B)
 
 Es un simulador de un sistema de ficheros tipo ext pero muy simplificado.
 En vez de usar una particion de verdad trabaja sobre particion.bin
