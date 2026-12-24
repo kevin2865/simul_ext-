@@ -3,7 +3,7 @@
  *
  * Simulador de un sistema de ficheros tipo ext muy simplificado.
  * Sistemas Operativos 2026-2027 - Proyecto.
- * Alumno: Kevin Vladimir Estrada Ocampo
+ * Alumno: Kevin Vladimir Estrada Ocampo (INSO2B)
  *
  * El programa carga en memoria el fichero binario particion.bin (100 bloques
  * de 512 bytes) y entra en un bucle de lectura de comandos:
@@ -182,7 +182,17 @@ int main(void)
 int ComprobarComando(char *strcomando, char *orden, char *argumento1, char *argumento2)
 {
     char extra[LONGITUD_COMANDO];
-    int n, i;
+    int n, i, c;
+
+    /* Si la linea no cabe en el buffer se descarta entera: si no, el trozo
+       que sobra se leeria despues como si fuera otro comando */
+    if (strlen(strcomando) == LONGITUD_COMANDO - 1 &&
+        strcomando[LONGITUD_COMANDO - 2] != '\n') {
+        while ((c = getchar()) != '\n' && c != EOF)
+            ;
+        printf("ERROR: comando demasiado largo\n");
+        return -1;
+    }
 
     orden[0] = argumento1[0] = argumento2[0] = extra[0] = '\0';
     n = sscanf(strcomando, "%99s %99s %99s %99s", orden, argumento1, argumento2, extra);
